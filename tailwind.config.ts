@@ -18,9 +18,9 @@ export default {
         success: "hsl(142 76% 45% / <alpha-value>)",
         warning: "hsl(35 100% 55% / <alpha-value>)",
         danger: "hsl(0 84% 60% / <alpha-value>)",
-        'ai-purple': "hsl(270 80% 60% / <alpha-value>)",
-        'blockchain-cyan': "hsl(180 80% 50% / <alpha-value>)",
-        'trading-gold': "hsl(45 90% 55% / <alpha-value>)",
+        'ai-purple': "hsl(0 70% 50% / <alpha-value>)",
+        'blockchain-cyan': "hsl(0 60% 55% / <alpha-value>)",
+        'trading-gold': "hsl(0 75% 58% / <alpha-value>)",
         card: {
           DEFAULT: "hsl(var(--card) / <alpha-value>)",
           foreground: "hsl(var(--card-foreground) / <alpha-value>)",

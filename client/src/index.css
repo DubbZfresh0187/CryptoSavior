@@ -32,15 +32,15 @@
 
   --sidebar-border: 220 13% 88%;
 
-  --sidebar-primary: 210 100% 45%;
+  --sidebar-primary: 0 84% 50%;
 
-  --sidebar-primary-foreground: 210 100% 98%;
+  --sidebar-primary-foreground: 0 0% 98%;
 
   --sidebar-accent: 220 13% 92%;
 
   --sidebar-accent-foreground: 222 20% 15%;
 
-  --sidebar-ring: 210 100% 50%;
+  --sidebar-ring: 0 84% 50%;
 
   --popover: 220 13% 94%;
 
@@ -48,9 +48,9 @@
 
   --popover-border: 220 13% 86%;
 
-  --primary: 210 100% 45%;
+  --primary: 0 84% 50%;
 
-  --primary-foreground: 210 100% 98%;
+  --primary-foreground: 0 0% 98%;
 
   --secondary: 220 13% 90%;
 
@@ -60,21 +60,21 @@
 
   --muted-foreground: 222 20% 40%;
 
-  --accent: 220 15% 86%;
+  --accent: 0 70% 45%;
 
-  --accent-foreground: 222 20% 15%;
+  --accent-foreground: 0 0% 98%;
 
   --destructive: 0 84% 50%;
 
   --destructive-foreground: 0 0% 98%;
 
   --input: 220 13% 75%;
-  --ring: 210 100% 50%;
-  --chart-1: 210 100% 35%;
+  --ring: 0 84% 50%;
+  --chart-1: 0 84% 50%;
   --chart-2: 142 76% 35%;
-  --chart-3: 270 80% 40%;
+  --chart-3: 0 70% 40%;
   --chart-4: 35 100% 40%;
-  --chart-5: 180 80% 35%;
+  --chart-5: 0 60% 45%;
 
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
   --font-serif: Georgia, serif;
@@ -150,15 +150,15 @@
 
   --sidebar-border: 222 16% 20%;
 
-  --sidebar-primary: 210 100% 55%;
+  --sidebar-primary: 0 84% 60%;
 
-  --sidebar-primary-foreground: 210 100% 98%;
+  --sidebar-primary-foreground: 0 0% 98%;
 
   --sidebar-accent: 222 16% 20%;
 
   --sidebar-accent-foreground: 0 0% 98%;
 
-  --sidebar-ring: 210 100% 55%;
+  --sidebar-ring: 0 84% 60%;
 
   --popover: 222 16% 18%;
 
@@ -166,9 +166,9 @@
 
   --popover-border: 222 16% 22%;
 
-  --primary: 210 100% 55%;
+  --primary: 0 84% 60%;
 
-  --primary-foreground: 210 100% 98%;
+  --primary-foreground: 0 0% 98%;
 
   --secondary: 222 16% 22%;
 
@@ -178,7 +178,7 @@
 
   --muted-foreground: 0 0% 70%;
 
-  --accent: 222 18% 24%;
+  --accent: 0 70% 55%;
 
   --accent-foreground: 0 0% 98%;
 
@@ -187,12 +187,12 @@
   --destructive-foreground: 0 0% 98%;
 
   --input: 222 18% 32%;
-  --ring: 210 100% 55%;
-  --chart-1: 210 100% 65%;
+  --ring: 0 84% 60%;
+  --chart-1: 0 84% 60%;
   --chart-2: 142 76% 55%;
-  --chart-3: 270 80% 65%;
+  --chart-3: 0 70% 50%;
   --chart-4: 35 100% 60%;
-  --chart-5: 180 80% 60%;
+  --chart-5: 0 60% 55%;
 
   --shadow-2xs: 0px 1px 2px 0px hsl(0 0% 0% / 0.30);
   --shadow-xs: 0px 1px 3px 0px hsl(0 0% 0% / 0.40);
