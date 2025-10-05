@@ -25,22 +25,25 @@ export default function AIChat({ isOpen, onClose }: AIChatProps) {
   const handleSend = () => {
     if (!input.trim()) return;
     
-    const userMessage: Message = {
-      id: messages.length + 1,
-      role: 'user',
-      content: input
-    };
-    
-    setMessages(prev => [...prev, userMessage]);
+    setMessages(prev => {
+      const userMessage: Message = {
+        id: prev.length + 1,
+        role: 'user',
+        content: input
+      };
+      return [...prev, userMessage];
+    });
     setInput('');
     
     setTimeout(() => {
-      const aiResponse: Message = {
-        id: messages.length + 2,
-        role: 'assistant',
-        content: 'I\'m analyzing your request. This is a demo response - real AI integration coming soon!'
-      };
-      setMessages(prev => [...prev, aiResponse]);
+      setMessages(prev => {
+        const aiResponse: Message = {
+          id: prev.length + 1,
+          role: 'assistant',
+          content: 'I\'m analyzing your request. This is a demo response - real AI integration coming soon!'
+        };
+        return [...prev, aiResponse];
+      });
     }, 1000);
   };
 
@@ -100,7 +103,7 @@ export default function AIChat({ isOpen, onClose }: AIChatProps) {
               placeholder="Ask me anything..."
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              onKeyPress={(e) => e.key === 'Enter' && handleSend()}
+              onKeyDown={(e) => e.key === 'Enter' && handleSend()}
               data-testid="input-chat-message"
             />
             <Button size="icon" onClick={handleSend} data-testid="button-send-message">
